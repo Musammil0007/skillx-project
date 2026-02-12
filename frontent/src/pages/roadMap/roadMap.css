@@ -1,0 +1,86 @@
+.road-map {
+  background-image: url(../../assets/images/main.png);
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+}
+.roadmap-btns {
+  width: 50%;
+  margin: 30px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.road-map h1 {
+  color: #fff;
+  text-align: center;
+  padding-bottom: 30px;
+  padding-top:50px;
+}
+section {
+  scroll-margin-top: 100px;
+}
+
+.road-map-icons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  color: #fff;
+  width: 100%;
+  max-width: 900px;
+  margin: 20px auto;
+}
+.mongo {
+  height: 50px;
+  width: 50px;
+  margin: 20px;
+}
+.final {
+  height: 50px;
+  width: 50px;
+}
+.fa {
+  text-decoration: none;
+  border: 1px solid gray;
+  border-radius: 10px;
+  padding: 10px;
+  color: #fff;
+  background: transparent;
+}
+
+.ro {
+  text-align: center;
+  width: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.ro p,
+h2 {
+  text-align: center;
+}
+.fa-solid {
+  color: #fff;
+  padding: 10px;
+}
+.ro h2 {
+  font-size: 20px;
+}
+.ro h1 {
+  font-size: 20px;
+}
+
+@media (max-width: 690px) {
+  .roadmap-btns a {
+    font-size: 10px;
+  }
+}
+@media (max-width: 375px) {
+  .roadmap-btns a {
+    font-size: 6px;
+  }
+}

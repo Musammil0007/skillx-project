@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+.home {
+  background-image: url("../../assets/images/hero.png");
+  padding: 120px 6% 120px 4%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  height: 90vh;
+}
+.home h1 {
+  color: white;
+  font-size: 70px;
+  margin-left: 5px;
+  padding-top: 30px;
+}
+.home h1 span {
+  color: #4ade80;
+}
+.get {
+  margin-left: 10px;
+  padding: 12px;
+  background-color: #f97316;
+  width: 150px;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+.home p {
+  color: white;
+  margin-left: 10px;
+  margin-bottom: 10px;
+}
+@media (max-width: 600px) {
+  .home {
+    text-align: center;
+    background-position: center;
+    background-position: bottom;
+    padding: 100px auto;
+    background-image: url("../../assets/images/main.png");
+  }
+  .home h1 {
+    font-size: 50px;
+  }
+}

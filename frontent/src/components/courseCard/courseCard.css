@@ -1,0 +1,32 @@
+.course{
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .course h1{
+    font-size: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+    }
+
+
+    .course a{
+    display: block;
+    margin-top: 8px;
+    text-decoration: none;
+    color: #007bff;
+    font-size: 14px;
+    }
+    .course .download,
+    .course a:last-child{
+    display: block;
+    width: fit-content;
+    margin: 12px auto 0 auto; 
+    padding: 8px 14px;
+    background: #ff6b00;
+    color: white;
+    border-radius: 8px;
+    text-align: center;
+    }
